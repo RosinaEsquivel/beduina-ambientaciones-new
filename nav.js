@@ -25,9 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
         toggle.classList.remove('open');
       });
     });
-
-    // Dropdown menus
-  } // <-- close if(toggle && nav)
+  }
 
   const dropdownTriggers = document.querySelectorAll('.dropdown-trigger');
 
@@ -107,13 +105,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Contact form
-  const contactForm = document.getElementById('contact-form');
-  if (contactForm) {
-    contactForm.addEventListener('submit', e => {
-      e.preventDefault();
-      alert('Thank you for your message! We will get back to you soon.');
-      contactForm.reset();
-    });
-  }
+  // Contact form (contact.html and index.html)
+  ['contact-form', 'home-contact-form'].forEach(id => {
+    const form = document.getElementById(id);
+    if (form) {
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        alert('Thank you for your message! We will get back to you soon.');
+        form.reset();
+      });
+    }
+  });
 });

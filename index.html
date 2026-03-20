@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Beduina ambientaciones — Home</title>
+  <meta name="description" content="Beduina ambientaciones: servicios de decoración para bodas y eventos en Buenos Aires. Creamos ambientes únicos inspirados en la naturaleza." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="home.css" />
   <link rel="stylesheet" href="responsive.css" />
@@ -48,7 +49,7 @@
                       </svg>
                       <strong>Decoration</strong>
                     </div>
-                    <p class="dropdown-menu__sub">Lorem ipsum dolor sit amet consectetur:</p>
+                    <p class="dropdown-menu__sub">Creamos ambientaciones únicas para cada celebración:</p>
                     <ul class="dropdown-menu__list">
                       <li><a href="services.html">• Weddings</a></li>
                       <li><a href="services.html">• Corporate Events</a></li>
@@ -99,7 +100,7 @@
                       </svg>
                       <strong>Decoration</strong>
                     </div>
-                    <p class="dropdown-menu__sub">Lorem ipsum dolor sit amet consectetur:</p>
+                    <p class="dropdown-menu__sub">Creamos ambientaciones únicas para cada celebración:</p>
                     <ul class="dropdown-menu__list">
                       <li><a href="products.html">• Weddings</a></li>
                       <li><a href="products.html">• Business events</a></li>
@@ -294,22 +295,22 @@
       </p>
       <div class="gallery-preview__grid">
         <a href="gallery.html" class="gallery-preview__item">
-          <img src="./assets/home_latest_work_image_1773108364063.png" alt="Wedding decoration" />
+          <img src="./assets/home_latest_work_image_1773108364063.png" alt="Wedding decoration" loading="lazy" />
         </a>
         <a href="gallery.html" class="gallery-preview__item">
-          <img src="./assets/7d5c643c11fdf389507061bbf05c4f165d1503aa.png" alt="Wedding table" />
+          <img src="./assets/7d5c643c11fdf389507061bbf05c4f165d1503aa.png" alt="Wedding table" loading="lazy" />
         </a>
         <a href="gallery.html" class="gallery-preview__item">
-          <img src="./assets/1bedeec6ccf947348162642f59c76808db823e68.png" alt="Floral arrangement" />
+          <img src="./assets/1bedeec6ccf947348162642f59c76808db823e68.png" alt="Floral arrangement" loading="lazy" />
         </a>
         <a href="gallery.html" class="gallery-preview__item">
-          <img src="./assets/7fca9073700e6eccbfecd9b85f4c7a802c9005ae.png" alt="Boho wedding arch" />
+          <img src="./assets/7fca9073700e6eccbfecd9b85f4c7a802c9005ae.png" alt="Boho wedding arch" loading="lazy" />
         </a>
         <a href="gallery.html" class="gallery-preview__item">
-          <img src="./assets/7a0d2cb834b74cbf0ebe72680551a42b4c1a7c27.png" alt="Wedding ceremony" />
+          <img src="./assets/7a0d2cb834b74cbf0ebe72680551a42b4c1a7c27.png" alt="Wedding ceremony" loading="lazy" />
         </a>
         <a href="gallery.html" class="gallery-preview__item">
-          <img src="./assets/274841981eefdfb50251f6e9922c130a65e14585.png" alt="Wedding flowers" />
+          <img src="./assets/274841981eefdfb50251f6e9922c130a65e14585.png" alt="Wedding flowers" loading="lazy" />
         </a>
       </div>
       <div class="text-center" style="margin-top:40px;">
@@ -334,7 +335,7 @@
           <p class="testimonial__text">"Beduina exceeded every expectation. Our wedding felt like a dream—every flower,
             every detail was perfect."</p>
           <div class="testimonial__author">
-            <img src="./assets/490a5e5a323fad1cf057747fa6a94d932a1d3f1c.png" alt="Avatar" />
+            <img src="./assets/490a5e5a323fad1cf057747fa6a94d932a1d3f1c.png" alt="Maria y Javier" />
             <div>
               <strong>Maria & Javier</strong>
               <span>Buenos Aires, 2023</span>
@@ -346,7 +347,7 @@
           <p class="testimonial__text">"The team at Beduina brought our nature-inspired vision to life. Absolutely
             magical and eco-conscious."</p>
           <div class="testimonial__author">
-            <img src="./assets/ea706f4f6b6e1aff90d1f5c81086ee618b55b2ca.png" alt="Avatar" />
+            <img src="./assets/ea706f4f6b6e1aff90d1f5c81086ee618b55b2ca.png" alt="Valentina y Lucas" />
             <div>
               <strong>Valentina & Lucas</strong>
               <span>Córdoba, 2023</span>
@@ -358,7 +359,7 @@
           <p class="testimonial__text">"Three sisters with a passion—it shows in every detail. Our guests were in awe
             all night long."</p>
           <div class="testimonial__author">
-            <img src="./assets/0c23a1fb05b9e999c48d5923b89a8a3f1f11e890.png" alt="Avatar" />
+            <img src="./assets/0c23a1fb05b9e999c48d5923b89a8a3f1f11e890.png" alt="Sofía y Mateo" />
             <div>
               <strong>Sofía & Mateo</strong>
               <span>Mendoza, 2024</span>
@@ -403,15 +404,15 @@
 
       <form class="contact__form" id="home-contact-form">
         <div class="contact__field">
-          <label>Name <span>*</span></label>
-          <input type="text" required placeholder="Type..." />
+          <label for="home-name">Name <span>*</span></label>
+          <input id="home-name" type="text" required placeholder="Type..." />
         </div>
         <div class="contact__field">
-          <label>Email <span>*</span></label>
-          <input type="email" required placeholder="Type..." />
+          <label for="home-email">Email <span>*</span></label>
+          <input id="home-email" type="email" required placeholder="Type..." />
         </div>
         <div class="contact__field">
-          <label>Message <span>*</span></label>
+          <label for="contact-message">Message <span>*</span></label>
           <textarea id="contact-message" required placeholder="Type..." maxlength="200"></textarea>
           <div class="contact__field-footer">
             <label class="contact__checkbox">
@@ -498,7 +499,7 @@
       </div>
     </div>
     <div class="footer__bottom">
-      <p class="footer__copy">@2024 Beduina ambientaciones. All rights reserved</p>
+      <p class="footer__copy">© 2026 Beduina ambientaciones. All rights reserved</p>
       <nav class="footer__legal">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>
